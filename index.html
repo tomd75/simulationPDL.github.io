@@ -264,23 +264,6 @@ nav.tabs[data-mode="reimp"]{grid-template-columns:repeat(3,1fr)!important}
 #detLink{flex-direction:row!important;flex-wrap:wrap;align-items:center!important;margin:0 0 14px!important}
 #detLink .seg{flex-shrink:0}
 .det-sum{border:1px solid var(--line);border-radius:12px;padding:6px 12px;background:var(--bg)}
-.blk-h{flex-wrap:wrap}
-.blk-reset{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:99px;padding:5px 10px;min-height:32px;font:600 12px var(--sans);flex-shrink:0}
-.blk-reset svg{width:15px;height:15px}
-.blk-reset:hover{color:var(--ink);border-color:var(--ink)}
-
-.kpis.two{grid-template-columns:1fr 1fr}
-.kpis.two .kpi:not(.hero) .n{font-size:26px}
-.pick{position:relative;flex:1;min-width:0}
-.pick input{width:100%;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:8px 36px 8px 12px;min-height:44px}
-.pick input:focus{border-color:var(--amber)}
-.pick .pick-ico{position:absolute;right:10px;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none;font-size:14px}
-.pick-list{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:40;max-height:300px;overflow-y:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 28px rgba(29,27,24,.18);padding:4px}
-.pick-list button{display:block;width:100%;text-align:left;border:none;background:none;color:var(--ink);padding:9px 10px;border-radius:8px;font-size:15px;line-height:1.25}
-.pick-list button small{display:block;color:var(--muted);font-size:12px}
-.pick-list button.on,.pick-list button:hover{background:var(--amber-soft)}
-.pick-list .pick-empty{padding:10px;color:var(--muted);font-size:14px}
-.pick-list .pick-g{padding:8px 10px 2px;font:600 12px var(--sans);color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
 .recap-line.sm{font-size:13px;color:var(--muted);padding-top:0}
 .menu-wrap{position:relative}
 .mode-menu{position:absolute;right:0;top:42px;z-index:60;min-width:230px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 28px rgba(29,27,24,.18);padding:6px}
@@ -344,7 +327,7 @@ nav.tabs[data-mode="reimp"]{grid-template-columns:repeat(3,1fr)!important}
     <p class="hint">Décrivez le rayon bloc par bloc : le DGP se calcule au fur et à mesure.</p>
 
     <div class="blk">
-      <div class="blk-h"><span class="blk-n">1</span><h3>Magasin</h3><button type="button" class="blk-reset" data-reset="r-mag" aria-label="Remettre ce bloc à zéro" title="Remettre à zéro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 2.6-6.4"/><path d="M3 4v5h5"/></svg><span>Remise à zéro</span></button></div>
+      <div class="blk-h"><span class="blk-n">1</span><h3>Magasin</h3></div>
       <div class="blk-b grid2">
         <div class="field"><label for="magasin">Nom du magasin</label><input id="magasin" placeholder="Ex. Carrefour Vénissieux"></div>
         <div class="field"><label for="m1">Nom du M1</label><input id="m1" placeholder="Qui fait le relevé"></div>
@@ -353,7 +336,7 @@ nav.tabs[data-mode="reimp"]{grid-template-columns:repeat(3,1fr)!important}
     </div>
 
     <div class="blk">
-      <div class="blk-h"><span class="blk-n">2</span><h3>Objectif</h3><button type="button" class="blk-reset" data-reset="r-obj" aria-label="Remettre ce bloc à zéro" title="Remettre à zéro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 2.6-6.4"/><path d="M3 4v5h5"/></svg><span>Remise à zéro</span></button></div>
+      <div class="blk-h"><span class="blk-n">2</span><h3>Objectif</h3></div>
       <div class="blk-b">
         <p class="hint">Objectif de part de linéaire AB InBev pour ce magasin, en pourcentage, en mètres ou en centimètres.</p>
         <div class="grid2">
@@ -369,7 +352,7 @@ nav.tabs[data-mode="reimp"]{grid-template-columns:repeat(3,1fr)!important}
     </div>
 
     <div class="blk">
-      <div class="blk-h"><span class="blk-n">3</span><h3>Éléments du rayon</h3><button type="button" class="blk-reset" data-reset="r-elem" aria-label="Remettre ce bloc à zéro" title="Remettre à zéro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 2.6-6.4"/><path d="M3 4v5h5"/></svg><span>Remise à zéro</span></button></div>
+      <div class="blk-h"><span class="blk-n">3</span><h3>Éléments du rayon</h3></div>
       <div class="blk-b">
         <p class="hint">Un bloc par groupe d'éléments identiques. Les demi-palettes et palettes se saisissent par élément : 2 éléments avec 2 demi-palettes chacun comptent 4 demi-palettes.</p>
         <div id="elemList"></div>
@@ -378,7 +361,7 @@ nav.tabs[data-mode="reimp"]{grid-template-columns:repeat(3,1fr)!important}
     </div>
 
     <div class="blk">
-      <div class="blk-h"><span class="blk-n">4</span><h3>Au sol, hors éléments</h3><button type="button" class="blk-reset" data-reset="r-sol" aria-label="Remettre ce bloc à zéro" title="Remettre à zéro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 2.6-6.4"/><path d="M3 4v5h5"/></svg><span>Remise à zéro</span></button></div>
+      <div class="blk-h"><span class="blk-n">4</span><h3>Au sol, hors éléments</h3></div>
       <div class="blk-b">
         <p class="hint">Uniquement les demi-palettes et palettes posées seules, en dehors d'un élément. Une demi-palette compte si elle repose sur un support et atteint 4 hauteurs de gerbage (pack Leffe 12x25cl). Posée dans le mauvais sens, elle compte pour deux.</p>
         <div class="grid2">
@@ -390,7 +373,7 @@ nav.tabs[data-mode="reimp"]{grid-template-columns:repeat(3,1fr)!important}
     </div>
 
     <div class="blk">
-      <div class="blk-h"><span class="blk-n">5</span><h3>Mobilier</h3><button type="button" class="blk-reset" data-reset="r-mob" aria-label="Remettre ce bloc à zéro" title="Remettre à zéro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 2.6-6.4"/><path d="M3 4v5h5"/></svg><span>Remise à zéro</span></button></div>
+      <div class="blk-h"><span class="blk-n">5</span><h3>Mobilier</h3></div>
       <div class="blk-b">
         <p class="hint">Mobilier fournisseur : on le compte seulement s'il est intégré physiquement au rack bière.</p>
         <div id="mobList"></div>
@@ -406,7 +389,7 @@ nav.tabs[data-mode="reimp"]{grid-template-columns:repeat(3,1fr)!important}
   <!-- ============ FACINGS ============ -->
   <section class="view" id="v-facings" aria-label="Facings">
     <h2>Facings</h2>
-    <div class="row-head"><p class="hint" style="margin:0">Touchez + pour chaque facing. Un facing gerbé (deux packs superposés) compte pour un seul facing.</p><button type="button" class="blk-reset" data-reset="r-fac" aria-label="Remettre ce bloc à zéro" title="Remettre à zéro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 2.6-6.4"/><path d="M3 4v5h5"/></svg><span>Remise à zéro</span></button></div>
+    <p class="hint">Touchez + pour chaque facing. Un facing gerbé (deux packs superposés) compte pour un seul facing.</p>
     <div id="fSol"></div>
     <input class="search" id="fSearch" type="search" placeholder="Chercher une marque, un produit, un format">
     <div class="chips" id="fChips"></div>
@@ -434,7 +417,7 @@ nav.tabs[data-mode="reimp"]{grid-template-columns:repeat(3,1fr)!important}
     <p class="hint">Renseignez le point de départ, puis ajoutez ce qui est gagné ou perdu. Le résultat se met à jour en bas de page.</p>
 
     <div class="blk">
-      <div class="blk-h"><span class="blk-n">1</span><h3>Point de départ</h3><button type="button" class="blk-reset" data-reset="s-depart" aria-label="Remettre ce bloc à zéro" title="Remettre à zéro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 2.6-6.4"/><path d="M3 4v5h5"/></svg><span>Remise à zéro</span></button></div>
+      <div class="blk-h"><span class="blk-n">1</span><h3>Point de départ</h3></div>
       <div class="blk-b">
         <div class="det-link" id="detLink"></div>
         <div id="s0Simple">
@@ -456,16 +439,16 @@ nav.tabs[data-mode="reimp"]{grid-template-columns:repeat(3,1fr)!important}
     </div>
 
     <div class="blk">
-      <div class="blk-h"><span class="blk-n">2</span><h3>Gagné ou perdu</h3><span data-impact="mv"></span><button type="button" class="blk-reset" data-reset="s-mv" aria-label="Remettre ce bloc à zéro" title="Remettre à zéro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 2.6-6.4"/><path d="M3 4v5h5"/></svg><span>Remise à zéro</span></button></div>
+      <div class="blk-h"><span class="blk-n">2</span><h3>Gagné ou perdu</h3><span data-impact="mv"></span></div>
       <div class="blk-b">
-        <p class="hint">Tapez le produit (ex. « leffe 33 », « corona can »), choisissez-le, puis les facings, demi-palettes ou palettes gagnés (+) ou perdus (−) par AB InBev. La place est prise ou rendue à la concurrence : le DGP ne change pas ici. Si le rayon s'agrandit ou rétrécit, indiquez-le dans le bloc 3.</p>
+        <p class="hint">Choisissez le produit, puis les facings, demi-palettes ou palettes gagnés (+) ou perdus (−) par AB InBev. La place est prise ou rendue à la concurrence : le DGP ne change pas ici. Si le rayon s'agrandit ou rétrécit, indiquez-le dans le bloc 3.</p>
         <div id="mvList"></div>
         <button class="btn amber" id="mvAdd" style="width:100%">+ Ajouter un produit</button>
       </div>
     </div>
 
     <div class="blk">
-      <div class="blk-h"><span class="blk-n">3</span><h3>Taille du rayon</h3><span data-impact="ry"></span><button type="button" class="blk-reset" data-reset="s-ry" aria-label="Remettre ce bloc à zéro" title="Remettre à zéro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 2.6-6.4"/><path d="M3 4v5h5"/></svg><span>Remise à zéro</span></button></div>
+      <div class="blk-h"><span class="blk-n">3</span><h3>Taille du rayon</h3><span data-impact="ry"></span></div>
       <div class="blk-b">
         <p class="hint">Éléments, étagères, demi-palettes ou palettes d'autres fournisseurs ajoutés (+) ou retirés (−). Seul le DGP change.</p>
         <div id="ryList"></div>
@@ -502,18 +485,15 @@ nav.tabs[data-mode="reimp"]{grid-template-columns:repeat(3,1fr)!important}
 
     <div id="detBody" hidden>
       <div class="blk">
-        <div class="blk-h"><span class="blk-n">A</span><h3>Taille du DGP</h3><button type="button" class="blk-reset" data-reset="d-struct" aria-label="Remettre ce bloc à zéro" title="Remettre à zéro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 2.6-6.4"/><path d="M3 4v5h5"/></svg><span>Remise à zéro</span></button></div>
+        <div class="blk-h"><span class="blk-n">A</span><h3>Taille du DGP</h3></div>
         <div class="blk-b">
           <p class="hint">Saisissez la taille totale du rayon, puis la part en cave à bière. Tout ce qui n'est pas en cave à bière est en packs. Le DGP calculé remplace le DGP global de l'onglet Simulation.</p>
           <div id="stBody"></div>
         </div>
       </div>
-      <div class="blk res">
-        <div class="blk-h"><span class="blk-n">B</span><h3>Situation de départ</h3></div>
-        <div class="blk-b"><div id="detRes"></div></div>
       </div>
       <div class="blk">
-        <div class="blk-h"><span class="blk-n">C</span><h3>Objectif</h3><button type="button" class="blk-reset" data-reset="d-obj" aria-label="Remettre ce bloc à zéro" title="Remettre à zéro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 2.6-6.4"/><path d="M3 4v5h5"/></svg><span>Remise à zéro</span></button></div>
+        <div class="blk-h"><span class="blk-n">B</span><h3>Objectif</h3></div>
         <div class="blk-b">
           <div class="f-row">
             <div class="field"><label for="detObj">Objectif de PDL (facultatif)</label><input id="detObj" data-s0="objVal" inputmode="decimal" placeholder="Ex. 20"></div>
@@ -522,7 +502,7 @@ nav.tabs[data-mode="reimp"]{grid-template-columns:repeat(3,1fr)!important}
         </div>
       </div>
       <div class="blk">
-        <div class="blk-h"><span class="blk-n">D</span><h3>Facings de départ</h3><button type="button" class="blk-reset" data-reset="d-fac" aria-label="Remettre ce bloc à zéro" title="Remettre à zéro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 2.6-6.4"/><path d="M3 4v5h5"/></svg><span>Remise à zéro</span></button></div>
+        <div class="blk-h"><span class="blk-n">C</span><h3>Facings de départ</h3></div>
         <div class="blk-b">
           <input class="search" id="s0Search" type="search" placeholder="Chercher une marque, un produit, un format">
           <div class="chips" id="s0Chips"></div>
@@ -560,7 +540,7 @@ nav.tabs[data-mode="reimp"]{grid-template-columns:repeat(3,1fr)!important}
     </div>
     <div class="live-seg" id="simLiveS" hidden></div>
     <div class="live-nums" id="liveNums">
-      <div><div class="big" id="liveP">0,0 %</div><div class="lbl">PDL AB InBev</div></div>
+      <div><div class="big" id="liveP">0,00 %</div><div class="lbl">PDL AB InBev</div></div>
       <div><div class="mid" id="liveD">0 cm</div><div class="lbl">DGP rayon</div></div>
       <div><div class="mid" id="liveL">0 cm</div><div class="lbl">LD AB InBev</div></div>
     </div>
@@ -1250,7 +1230,7 @@ const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
 const num = v => { const n = parseFloat(String(v).replace(",", ".")); return isFinite(n) ? n : 0; };
 const fmtCm = n => `${Math.round(n).toLocaleString("fr-FR")} cm`;
-const fmtPct = n => `${(n * 100).toLocaleString("fr-FR", { minimumFractionDigits: 1, maximumFractionDigits: 1 })} %`;
+const fmtPct = n => `${(n * 100).toLocaleString("fr-FR", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} %`;
 function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.add("on"); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove("on"), 1800); }
 
 function saveDraft() { LS.set("pdl.draft", R); }
@@ -1427,38 +1407,6 @@ function show(v) {
 /* ------------------------------------------------------------------ */
 /* Vue Rayon                                                           */
 /* ------------------------------------------------------------------ */
-
-/* Remise à zéro par encadré */
-const RESETS = {
-  "r-mag": ["Effacer le nom du magasin et du M1 ?", () => { R.magasin = ""; R.m1 = ""; R.date = new Date().toISOString().slice(0, 10); LS.set("pdl.m1", ""); }],
-  "r-obj": ["Effacer l'objectif ?", () => { R.objectif = { valeur: 0, unite: (R.objectif || {}).unite || "pct" }; LS.set("pdl.objectif", R.objectif); }],
-  "r-elem": ["Revenir à un seul élément vide ?", () => { R.elements = [{ id: uid(), typeId: REF.elements[0]?.id || "e133", nb: 1, etag: num(REF.params.etag) || 5, segment: "pack", cabParElem: 0, virt: 0, dp: 0, pal: 0 }]; }],
-  "r-sol": ["Remettre à zéro les demi-palettes et palettes seules ?", () => { R.dpTotal = 0; R.palTotal = 0; }],
-  "r-mob": ["Supprimer tout le mobilier saisi ?", () => { R.mobiliers = []; }],
-  "r-fac": ["Remettre à zéro tous les facings, demi-palettes et palettes attribués ?", () => { R.facings = {}; R.dp = {}; R.pal = {}; solOpen.clear(); }],
-  "s-depart": ["Effacer le DGP, la part AB InBev et l'objectif du point de départ ?", () => { S2.dgp0 = 0; S2.pdl0 = 0; S2.ld0 = 0; S2.objectif = { ...S2.objectif, valeur: 0 }; }],
-  "s-mv": ["Supprimer tous les produits gagnés ou perdus ?", () => { S2.mvts = []; }],
-  "s-ry": ["Supprimer tous les changements de taille du rayon ?", () => { S2.rayon = []; }],
-  "d-struct": ["Remettre à zéro la taille du DGP ?", () => { S2.det.struct = { tot: { typeId: S2.det.struct.tot.typeId, etag: 0, dp: 0, pal: 0, ajust: 0 }, cab: { etag: 0, dp: 0, pal: 0, ajust: 0 } }; }],
-  "d-obj": ["Effacer l'objectif ?", () => { S2.objectif = { ...S2.objectif, valeur: 0 }; }],
-  "d-fac": ["Remettre à zéro tous les facings, demi-palettes et palettes de départ ?", () => { S2.det.f = {}; S2.det.dp = {}; S2.det.pal = {}; S2.det.mob = { pack: 0, cab: 0 }; s0SolOpen.clear(); }]
-};
-document.addEventListener("click", e => {
-  const b = e.target.closest("[data-reset]"); if (!b) return;
-  const r = RESETS[b.dataset.reset]; if (!r || !confirm(r[0])) return;
-  r[1]();
-  if (b.dataset.reset.startsWith("r-")) {
-    saveDraft();
-    if ($("#v-facings").classList.contains("on")) renderFacings(); else renderRayon();
-    refreshLive();
-  } else {
-    saveSim2();
-    if ($("#v-s-detail").classList.contains("on")) renderDetail(); else renderSimMain();
-    refreshSim();
-  }
-  toast("Remis à zéro");
-});
-
 /* Menu de changement de mode (maison) */
 $("#homeBtn").addEventListener("click", e => {
   e.stopPropagation();
@@ -1756,7 +1704,7 @@ const enc = encodeURIComponent, dec = decodeURIComponent;
 const abiProducts = () => allProducts().filter(p => p.abi);
 const prodById = id => allProducts().find(p => p.id === id);
 const fmtDCm = n => Math.abs(n) < 0.05 ? "0 cm" : `${n > 0 ? "+" : "-"}${fmtCm(Math.abs(n))}`;
-const fmtPts = n => `${n >= -5e-7 ? "+" : "-"}${Math.abs(n * 100).toLocaleString("fr-FR", { minimumFractionDigits: 1, maximumFractionDigits: 1 })} pt`;
+const fmtPts = n => `${n >= -5e-5 ? "+" : "-"}${Math.abs(n * 100).toLocaleString("fr-FR", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} pt`;
 const tone = n => n > 5e-7 ? "t-up" : n < -5e-7 ? "t-down" : "";
 const unitK = () => S2.unite === "m" ? 100 : 1;
 const uLab = () => S2.unite === "m" ? "m" : "cm";
@@ -1787,11 +1735,6 @@ function simBase() {
       const p = prodById(id); if (!p) continue;
       const cm = num(n) * num(unit); det.pack += cm; addB(p.marque || "Sans marque", cm);
     }
-    // Mobilier AB InBev repris d'un relevé de réimplantation
-    const mob = D.mob || {};
-    det.pack += num(mob.pack); det[seg ? "cab" : "pack"] += num(mob.cab);
-    det.mob = num(mob.pack) + num(mob.cab);
-    addB("Mobilier AB InBev", det.mob);
   }
   const ref = S2.saisie === "pct" ? num(S2.pdl0) / 100 * (dgpPack + dgpCab) : num(S2.ld0) * k;
   const ldCab = D.on && seg ? det.cab : 0;
@@ -1941,7 +1884,7 @@ function refreshSim() {
   }
   document.querySelectorAll("[data-impact]").forEach(el => { el.innerHTML = badgeHTML(c, el.dataset.impact); });
   renderS0Recap(c);
-  if ($("#v-s-detail").classList.contains("on")) { renderDetRecap(c); renderDetRes(c); }
+  if ($("#v-s-detail").classList.contains("on")) renderDetRecap(c);
   if ($("#v-s-main").classList.contains("on")) renderSimResult(c);
   return c;
 }
@@ -1950,8 +1893,7 @@ function badgeHTML(c, b) {
   const x = c.isole[b];
   const dLd = x.ldPack + x.ldCab, dDgp = x.dgpPack + x.dgpCab;
   if (Math.abs(dLd) < 0.05 && Math.abs(dDgp) < 0.05) return `<span class="badge">Aucun changement</span>`;
-  if (b === "ry") return `<span class="badge ${tone(-dDgp)}"><b>DGP ${fmtDCm(dDgp)}</b><small>Impact en points : voir Résultat</small></span>`;
-  return `<span class="badge ${tone(dLd)}"><b>LD ${fmtDCm(dLd)}</b><small>Impact en points : voir Résultat</small></span>`;
+  return `<span class="badge ${tone(x.dpdl)}"><b>${fmtPts(x.dpdl)}</b><small>LD ${fmtDCm(dLd)} · DGP ${fmtDCm(dDgp)}</small></span>`;
 }
 
 /* --- Vue Simulation : point de départ --- */
@@ -1990,7 +1932,6 @@ function renderS0Recap(c = simCompute()) {
         <div class="recap-line"><span>PDL de départ</span><b>${e0.dgp ? fmtPct(e0.pdl) : "–"}</b></div>
         <div class="recap-line"><span>Objectif</span><b>${objTxt}</b></div>
       </div>
-      ${detWarnings(c).length ? `<div class="warn" style="margin:8px 0 0">Le détail contient ${detWarnings(c).length} incohérence${detWarnings(c).length > 1 ? "s" : ""} : ouvrez-le pour corriger.</div>` : ""}
       ${c.ok ? ecartHTML(e0.ld, e0.dgp, S2.objectif) : ""}
       <button class="btn amber" data-goto="s-detail" style="width:100%;margin-top:12px">${base.seg || base.det.nbF ? "Modifier le détail" : "Saisir le détail"} →</button>`;
     return;
@@ -2007,80 +1948,11 @@ function prodOptions(sel) {
   return Object.keys(g).sort((a, b) => a.localeCompare(b, "fr")).map(m => `<optgroup label="${esc(m)}">${g[m].map(p =>
     `<option value="${p.id}" ${p.id === sel ? "selected" : ""}>${esc(m)} ${esc(p.nom)} ${esc(p.format)} (${num(p.largeur).toLocaleString("fr-FR")} cm${p.segment === "cab" ? ", CAB" : ""})</option>`).join("")}</optgroup>`).join("");
 }
-const normTxt = t => String(t || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/×/g, "x").replace(/,/g, ".");
-function prodLabel(p) { return p ? `${p.marque} ${p.nom} ${p.format}` : ""; }
-function prodHay(p) { return normTxt(`${p.marque} ${p.nom} ${p.format} ${p.segment === "cab" ? "cab cave" : "pack"} ${estCan(p) ? "can canette" : ""} ${estNab(p) ? "nab sans alcool 0.0" : ""}`); }
-let pickIdx = 0;
-function pickMatches(q) {
-  const toks = normTxt(q).split(/\s+/).filter(Boolean);
-  return abiProducts().filter(p => toks.every(t => prodHay(p).includes(t)))
-    .sort((a, b) => (a.marque || "").localeCompare(b.marque || "", "fr") || num(a.largeur) - num(b.largeur));
-}
-function openPick(wrap, q) {
-  closePicks(wrap);
-  const mv = S2.mvts.find(x => x.id === wrap.dataset.pick);
-  const cur = prodById(mv && mv.prodId);
-  // Champ encore égal au produit choisi : on montre toute la liste
-  const list = pickMatches(cur && q === prodLabel(cur) ? "" : q);
-  let box = wrap.querySelector(".pick-list");
-  if (!box) { box = document.createElement("div"); box.className = "pick-list"; box.setAttribute("role", "listbox"); wrap.appendChild(box); }
-  pickIdx = 0;
-  let last = "";
-  box.innerHTML = list.slice(0, 80).map((p, i) => {
-    const g = p.marque !== last ? `<div class="pick-g">${esc(p.marque)}</div>` : ""; last = p.marque;
-    return `${g}<button type="button" role="option" data-pickid="${p.id}" class="${i === 0 ? "on" : ""}">${esc(p.nom)} ${esc(p.format)}<small>${num(p.largeur).toLocaleString("fr-FR")} cm${p.segment === "cab" ? " · CAB" : ""}${estCan(p) ? " · CAN" : ""}${estNab(p) ? " · NAB" : ""}${p.id === (cur || {}).id ? " · sélectionné" : ""}</small></button>`;
-  }).join("") || `<div class="pick-empty">Aucun produit AB InBev ne correspond.</div>`;
-  if (list.length > 80) box.insertAdjacentHTML("beforeend", `<div class="pick-empty">${list.length - 80} autres résultats : précisez la recherche.</div>`);
-}
-function closePicks(except) {
-  document.querySelectorAll(".pick").forEach(w => {
-    if (w === except) return;
-    const b = w.querySelector(".pick-list"); if (b) b.remove();
-    const mv = S2.mvts.find(x => x.id === w.dataset.pick), inp = w.querySelector("input");
-    if (mv && inp && document.activeElement !== inp) inp.value = prodLabel(prodById(mv.prodId));
-  });
-}
-function choosePick(wrap, pid) {
-  const mv = S2.mvts.find(x => x.id === wrap.dataset.pick); if (!mv) return;
-  mv.prodId = pid; saveSim2();
-  const inp = wrap.querySelector("input"); inp.value = prodLabel(prodById(pid)); inp.blur();
-  const b = wrap.querySelector(".pick-list"); if (b) b.remove();
-  updMvLine(mv.id); refreshSim();
-}
-document.addEventListener("focusin", e => { const i = e.target.closest("[data-mvsearch]"); if (i) { i.select(); openPick(i.closest(".pick"), i.value); } });
-document.addEventListener("input", e => { const i = e.target.closest("[data-mvsearch]"); if (i) openPick(i.closest(".pick"), i.value); });
-document.addEventListener("keydown", e => {
-  const i = e.target.closest("[data-mvsearch]"); if (!i) return;
-  const wrap = i.closest(".pick"), opts = [...wrap.querySelectorAll("[data-pickid]")];
-  if (e.key === "ArrowDown" || e.key === "ArrowUp") {
-    e.preventDefault(); if (!opts.length) return;
-    pickIdx = (pickIdx + (e.key === "ArrowDown" ? 1 : -1) + opts.length) % opts.length;
-    opts.forEach((o, k) => o.classList.toggle("on", k === pickIdx)); opts[pickIdx].scrollIntoView({ block: "nearest" });
-  } else if (e.key === "Enter") {
-    e.preventDefault(); if (opts[pickIdx]) choosePick(wrap, opts[pickIdx].dataset.pickid);
-  } else if (e.key === "Escape") { i.blur(); closePicks(); }
-});
-// mousedown plutôt que click : le choix est pris avant que le champ perde le focus
-document.addEventListener("mousedown", e => {
-  const o = e.target.closest("[data-pickid]");
-  if (o) { e.preventDefault(); choosePick(o.closest(".pick"), o.dataset.pickid); return; }
-  if (!e.target.closest(".pick")) closePicks();
-});
-document.addEventListener("touchstart", e => { if (!e.target.closest(".pick")) closePicks(); }, { passive: true });
-document.addEventListener("focusout", e => {
-  if (!e.target.closest("[data-mvsearch]")) return;
-  setTimeout(() => { if (!document.activeElement || !document.activeElement.closest(".pick")) closePicks(); }, 150);
-});
-document.addEventListener("click", e => { const o = e.target.closest("[data-pickid]"); if (o && o.closest(".pick")) choosePick(o.closest(".pick"), o.dataset.pickid); });
-
 function renderMvts() {
   $("#mvList").innerHTML = S2.mvts.map(mv => `
     <div class="line" data-mv="${mv.id}">
       <div class="row-head">
-        <div class="pick" data-pick="${mv.id}">
-          <input type="text" enterkeyhint="search" data-mvsearch autocomplete="off" aria-label="Produit : tapez pour chercher" placeholder="Tapez une marque, un format… ex. leffe 33" value="${esc(prodLabel(prodById(mv.prodId)))}">
-          <span class="pick-ico" aria-hidden="true">▾</span>
-        </div>
+        <select data-mvprod aria-label="Produit" class="sel">${prodOptions(mv.prodId)}</select>
         <button class="icon-btn" data-mvdel aria-label="Supprimer">✕</button>
       </div>
       <div class="trio">
@@ -2095,19 +1967,13 @@ function renderMvts() {
 function updMvLine(id) {
   const mv = S2.mvts.find(x => x.id === id), el = document.querySelector(`[data-mv="${id}"] [data-mvcm]`);
   if (!mv || !el) return;
-  const p = prodById(mv.prodId), P = REF.params; if (!p) { el.textContent = "Tapez le nom du produit puis choisissez-le dans la liste."; return; }
+  const p = prodById(mv.prodId), P = REF.params; if (!p) { el.textContent = "Produit introuvable"; return; }
   const cf = num(mv.f) * num(p.largeur), cs = num(mv.dp) * num(P.dp) + num(mv.pal) * num(P.pal), t = cf + cs;
   const parts = [];
   if (num(mv.f)) parts.push(`facings ${fmtDCm(cf)}`);
   if (cs) parts.push(`sol ${fmtDCm(cs)}`);
   let warn = "";
-  if (S2.det.on) {
-    const trop = [];
-    if (num(S2.det.f[p.id]) + num(mv.f) < 0) trop.push(`facings (départ ${num(S2.det.f[p.id])})`);
-    if (num(S2.det.dp[p.id]) + num(mv.dp) < 0) trop.push(`demi-palettes (départ ${num(S2.det.dp[p.id])})`);
-    if (num(S2.det.pal[p.id]) + num(mv.pal) < 0) trop.push(`palettes (départ ${num(S2.det.pal[p.id])})`);
-    if (trop.length) warn = `<div class="t-down" style="margin-top:4px">Plus de pertes qu'au départ : ${trop.join(", ")}.</div>`;
-  }
+  if (S2.det.on && num(S2.det.f[p.id]) + num(mv.f) < 0) warn = ` <span class="t-down">· plus de facings perdus qu'au départ</span>`;
   el.innerHTML = t || parts.length ? `LD <b class="${tone(t)}">${fmtDCm(t)}</b>${parts.length > 1 ? ` (${parts.join(", ")})` : ""}${warn}` : "Indiquez les facings, demi-palettes ou palettes gagnés (+) ou perdus (−).";
 }
 
@@ -2162,7 +2028,6 @@ function renderSimResult(c = simCompute()) {
     ${ecartHTML(e1.ld, e1.dgp, S2.objectif)}${resteHTML(e1, S2.objectif)}
 
     <h3 class="sub">D'où vient l'écart</h3>
-    <p class="hint" style="margin:0 0 6px">Les leviers sont appliqués dans cet ordre. Quand le DGP change, un même centimètre pèse plus ou moins lourd : les points de chaque ligne dépendent donc de l'ordre, mais leur somme donne toujours l'écart total.</p>
     <div class="casc">
       <div class="casc-row"><div class="lab">Point de départ</div><div class="val">${fmtPct(e0.pdl)}</div></div>
       ${c.cascade.map(x => `
@@ -2200,9 +2065,6 @@ function renderSimResult(c = simCompute()) {
     ${detail ? "" : `<p class="hint" style="margin:6px 0 0">Seules les variations apparaissent. Saisissez le détail de départ pour voir chaque marque en entier.</p>`}` : ""}
 
     ${e1.ld < -0.5 ? `<div class="warn" style="margin-top:10px">Le LD simulé devient négatif : les pertes saisies dépassent le linéaire de départ.</div>` : ""}
-    ${base.seg && e1.ldPack > e1.dgpPack + 0.5 ? `<div class="warn" style="margin-top:10px">Après changements, le LD packs dépasse le DGP packs : vérifiez la taille du rayon (bloc 3).</div>` : ""}
-    ${base.seg && e1.ldCab > e1.dgpCab + 0.5 ? `<div class="warn" style="margin-top:10px">Après changements, le LD cave à bière dépasse le DGP cave à bière : vérifiez la taille du rayon (bloc 3).</div>` : ""}
-    ${!base.seg && e1.ld > e1.dgp + 0.5 ? `<div class="warn" style="margin-top:10px">Après changements, le LD dépasse le DGP : vérifiez la taille du rayon (bloc 3).</div>` : ""}
     <div class="sellfi">
       <div><div style="font-size:13px;color:var(--muted)">DGP rayon bière après changements</div><b>${Math.round(e1.dgp)} cm</b></div>
       <button class="btn small" id="sCopyDgp">Copier</button>
@@ -2230,43 +2092,12 @@ function changeLines() {
 
 /* --- Onglet Détail --- */
 const s0SolOpen = new Set();
-/* Vue simplifiée de la situation de départ (bas de l'onglet Détail) */
-function renderDetRes(c = simCompute()) {
-  const box = $("#detRes"); if (!box) return;
-  const { e0, base } = c;
-  if (!e0.dgp) { box.innerHTML = `<div class="empty">Renseignez la taille du DGP (A) pour voir la PDL de départ.</div>`; return; }
-  let i = 0;
-  const brands = Object.entries(base.det.brands).filter(([, cm]) => cm > 0.04).sort((a, b) => b[1] - a[1])
-    .map(([n, cm]) => ({ n, cm, col: ABI_COLORS[i++ % ABI_COLORS.length] }));
-  const reste = Math.max(0, e0.dgp - e0.ld);
-  box.innerHTML = `${warnHTML(detWarnings(c))}
-    <div class="kpis two" style="margin-top:8px">
-      <div class="kpi hero"><div class="n">${fmtPct(e0.pdl)}</div><div class="t">PDL AB InBev avant les changements</div></div>
-      <div class="kpi"><div class="n">${base.seg ? fmtPct(e0.pdlPack) : "–"}</div><div class="t">PDL packs</div></div>
-      <div class="kpi"><div class="n">${base.seg && e0.dgpCab ? fmtPct(e0.pdlCab) : "–"}</div><div class="t">PDL cave à bière</div></div>
-      <div class="kpi"><div class="n">${fmtCm(e0.ld)}</div><div class="t">LD AB InBev</div></div>
-      <div class="kpi"><div class="n">${fmtCm(e0.dgp)}</div><div class="t">DGP du rayon</div></div>
-    </div>
-    ${ecartHTML(e0.ld, e0.dgp, S2.objectif)}
-    <h3 class="sub">Le rayon vu de face</h3>
-    <div class="shelf">
-      <div class="shelf-track" role="img" aria-label="Répartition du linéaire par marque">
-        ${brands.map(b => `<div style="flex:0 0 ${Math.min(100, b.cm / e0.dgp * 100)}%;background:${b.col}" title="${esc(b.n)}"></div>`).join("")}
-      </div>
-      <div class="shelf-foot"><span>0</span><span>${fmtCm(e0.dgp)}</span></div>
-    </div>
-    <div class="legend">
-      ${brands.map(b => `<div class="li"><span class="sw" style="background:${b.col}"></span><span>${esc(b.n)}</span><span class="m">${fmtCm(b.cm)}</span><span class="v">${fmtPct(b.cm / e0.dgp)}</span></div>`).join("")}
-      ${reste > 0.5 ? `<div class="li"><span class="sw" style="background:repeating-linear-gradient(135deg,var(--bg) 0 3px,var(--line) 3px 5px);border:1px solid var(--line)"></span><span style="color:var(--muted)">Autres fournisseurs</span><span class="m">${fmtCm(reste)}</span><span class="v">${fmtPct(reste / e0.dgp)}</span></div>` : ""}
-    </div>
-    ${!brands.length ? `<p class="hint" style="margin:8px 0 0">Saisissez les facings de départ (D) pour voir le split par marque.</p>` : ""}`;
-}
 function renderDetail() {
   syncSegs();
   const oi = $("#detObj"); if (oi && document.activeElement !== oi) oi.value = fmtIn(S2.objectif.valeur);
   $("#detBody").hidden = !S2.det.on;
   if (S2.det.on) { renderStruct(); renderS0List(); }
-  renderDetRecap(); renderDetRes();
+  renderDetRecap();
 }
 function renderStruct() {
   const S = S2.det.struct;
@@ -2309,20 +2140,6 @@ function updStruct() {
     <div class="recap-line" style="border-top:1px solid var(--line)"><span>DGP du rayon</span><b>${fmtCm(structDgp("tot").tot)}</b></div>
     ${over ? `<div class="warn" style="margin:6px 0 0">La cave à bière compte plus d'étagères, de demi-palettes ou de palettes que le total.</div>` : ""}`;
 }
-function detWarnings(c) {
-  const { base, e0 } = c, D = S2.det, S = D.struct, w = [];
-  if (!D.on) return w;
-  const sum = o => Object.entries(o).reduce((a, [id, n]) => a + (prodById(id) ? num(n) : 0), 0);
-  const dpAbi = sum(D.dp), palAbi = sum(D.pal);
-  if (base.seg && dpAbi > num(S.tot.dp)) w.push(`${dpAbi} demi-palette${dpAbi > 1 ? "s" : ""} AB InBev au départ (D), mais seulement ${num(S.tot.dp)} dans le rayon (A).`);
-  if (base.seg && palAbi > num(S.tot.pal)) w.push(`${palAbi} palette${palAbi > 1 ? "s" : ""} AB InBev au départ (D), mais seulement ${num(S.tot.pal)} dans le rayon (A).`);
-  if (["etag", "dp", "pal"].some(k => num(S.cab[k]) > num(S.tot[k]))) w.push("La cave à bière compte plus d'étagères, de demi-palettes ou de palettes que le total (A).");
-  if (base.seg && e0.ldPack > e0.dgpPack + 0.5) w.push(`Le LD packs (${fmtCm(e0.ldPack)}) dépasse le DGP packs (${fmtCm(e0.dgpPack)}).`);
-  if (base.seg && e0.ldCab > e0.dgpCab + 0.5) w.push(`Le LD cave à bière (${fmtCm(e0.ldCab)}) dépasse le DGP cave à bière (${fmtCm(e0.dgpCab)}).`);
-  if (!base.seg && e0.dgp && e0.ld > e0.dgp + 0.5) w.push("Le LD dépasse le DGP : vérifiez les facings ou la taille du rayon.");
-  return w;
-}
-const warnHTML = w => w.map(t => `<div class="warn" style="margin:8px 0 0">${t}</div>`).join("");
 function renderDetRecap(c = simCompute()) {
   const box = $("#detRecap"); if (!box) return;
   if (!S2.det.on) { box.innerHTML = `<p class="hint" style="margin:0">Activez le détail pour saisir le DGP, les facings de départ et l'objectif.</p>`; return; }
@@ -2332,8 +2149,7 @@ function renderDetRecap(c = simCompute()) {
     <div class="recap-line"><span>LD AB InBev</span><b>${fmtCm(e0.ld)}</b></div>
     <div class="recap-line"><span>PDL de départ</span><b>${e0.dgp ? fmtPct(e0.pdl) : "–"}</b></div>
     ${!e0.dgp ? `<p class="hint" style="margin:4px 0 0">Renseignez la taille du DGP (A) pour obtenir la PDL.</p>` : ""}
-    ${base.det.mob > 0.5 ? `<div class="recap-line sm"><span>dont mobilier AB InBev repris du relevé</span><span>${fmtCm(base.det.mob)}</span></div>` : ""}
-    ${warnHTML(detWarnings(c))}`;
+    ${e0.ld > e0.dgp + 0.5 && e0.dgp ? `<div class="warn" style="margin:6px 0 0">Le LD dépasse le DGP : vérifiez les facings ou la taille du rayon.</div>` : ""}`;
 }
 const s0Has = id => !!(num(S2.det.f[id]) || num(S2.det.dp[id]) || num(S2.det.pal[id]));
 function filtreProd(p, flt, q) {
@@ -2410,11 +2226,6 @@ function releveVersSimulation() {
     if (num(R.dp[p.id])) s.det.dp[p.id] = num(R.dp[p.id]);
     if (num(R.pal[p.id])) s.det.pal[p.id] = num(R.pal[p.id]);
   }
-  s.det.mob = { pack: 0, cab: 0 };
-  for (const m of R.mobiliers || []) {
-    const cat = REF.mobiliers.find(x => x.id === m.mobId); if (!cat || !m.abi) continue;
-    s.det.mob[m.segment === "cab" ? "cab" : "pack"] += num(cat.cm) * num(m.nb);
-  }
   s.objectif = { ...(R.objectif || s.objectif) };
   S2 = s; saveSim2(); show("s-main"); toast("Relevé repris comme point de départ");
 }
@@ -2440,7 +2251,7 @@ document.addEventListener("click", e => {
     } else if (k === "saisie" && v !== S2.saisie) {
       const b = simBase(), dgp = b.dgpPack + b.dgpCab, ld = b.ldPack + b.ldCab;
       if (v === "ld") S2.ld0 = r(ld / unitK());
-      else S2.pdl0 = dgp ? Math.round(ld / dgp * 1000) / 10 : 0;
+      else S2.pdl0 = dgp ? Math.round(ld / dgp * 10000) / 100 : 0;
       S2.saisie = v;
     } else if (k === "objUnite") S2.objectif = { ...S2.objectif, unite: v };
     else if (k === "detail") S2.det.on = v === "oui";
@@ -2480,9 +2291,11 @@ document.addEventListener("change", e => {
 });
 $("#s0Search").addEventListener("input", e => { s0Query = e.target.value.toLowerCase(); renderS0List(); });
 $("#mvAdd").onclick = () => {
-  if (!abiProducts().length) { toast("Aucun produit AB InBev au référentiel"); return; }
-  S2.mvts.push({ id: uid(), prodId: "", f: 0, dp: 0, pal: 0 }); saveSim2(); renderMvts(); refreshSim();
-  const last = document.querySelector("#mvList .line:last-child [data-mvsearch]"); if (last) last.focus();
+  const used = new Set(S2.mvts.map(m => m.prodId));
+  const p = abiProducts().find(x => !used.has(x.id)) || abiProducts()[0];
+  if (!p) { toast("Aucun produit AB InBev au référentiel"); return; }
+  S2.mvts.push({ id: uid(), prodId: p.id, f: 0, dp: 0, pal: 0 }); saveSim2(); renderMvts(); refreshSim();
+  const last = document.querySelector("#mvList .line:last-child select"); if (last) last.focus();
 };
 $("#ryAdd").onclick = () => {
   S2.rayon.push({ id: uid(), quoi: "elem", typeId: REF.elements[0]?.id || "", n: -1, etag: num(REF.params.etag) || 5, segment: "pack" });
